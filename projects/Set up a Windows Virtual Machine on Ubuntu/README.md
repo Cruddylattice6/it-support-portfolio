@@ -34,6 +34,23 @@ A Windows environment is needed for practice labs, but the home lab computer cur
 -                   11. test -r /dev/kvm && test -w /dev/kvm && echo "kvm access works" || echo "KVM access denied"  Reply:kvm access works
 -                   12. command -v virsh || echo "virsh is not installed
 -                   13. virsh -c qemu:///session capabilities helps narrow down whether the “No KVM” message is coming from Boxes’ backend rather than from the CPU or                          KVM device itself.
+-                   14. identify which version of Boxes is running. Run gnome-boxes --version
+-                 **15** changing directions. i found that flatpack can sometimes be used to circumvent gnome-boxes error message "Flatpak lets you run GNOME Boxes in a portable, dependency‑free container, bypassing host‑specific virtualization setup issues and making VM creation more consistent across                                Ubuntu and other Linux systems"
+-                   16. sudo apt instal flatpak
+-                   17. return to boxes and click create> install from file> downloads> windows 11 client
+-                   18. ensure to allocate 4.0 GiB, the windows 11 minimum to the VM
+-                   19. select i dont have a product key
+-                   20. VM system does not meet windows 11 system requirements- Windows secure boot and TPM                            2.0
+-                   21. Attempt to bypass Hardware Check fn+shift+f10, enter regedit
+-                   22. Navigate to HKEY_LOCAL_MACHINE\SYSTEM\Setup
+-                   23. click setup folder and right click setup
+-                   24. Select New> Key name the key Labconfig
+-                   25. right-click empty space, select NEW DWORD (32-bit) Value. Name, BypassTMPCheck
+-                   26. double-click and change value data from 0 to 1, click okay
+-                   27. repeat the proccess for BypassSecureBootCheck and set its value to 1
+-                   28. close Command Prompt and go back to windows setup screen, click back once and retry installation check
+-                   29. Installation check failed
+-                 **30** Changing Directions. Gnome-Boxes may have an internal issue or a compatability issue with current system. Shifting to LXD  
 - 
 - **Outcome:** [Say whether the Windows VM installed and started; don’t guess]
 - **How I verified it:** [Describe how you confirmed Windows and Ubuntu both work]

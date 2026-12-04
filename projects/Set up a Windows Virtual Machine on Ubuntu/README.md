@@ -58,7 +58,13 @@ A Windows environment is needed for practice labs, but the home lab computer cur
 -                   35. verify LXD is working, Run lxc info
 -                   36. To proceed with the installation, we need to prepare the downloaded image, by repackaging it with a tool called lxd-imagebuilder. lxd-imagebuilder is an image-building tool for LXC and LXD
 -                   37. install lxd-image builder, Run sudo snap install lxd-imagebuilder --classic --edge
--                   38.    
+-                   38. locate download directory and find windows 11 iso file Run, ls WindowsIsoImage.iso (Changed file name within gui for ease of access)
+-                   39. The file is now ready to repackage. during repackaging file name will change to, win11.lxd.iso, Run sudo lxd-imagebuilder repack-windows WindowsIsoImage.iso win11.lxd.iso
+-                   40. message “Required tool “hivexregedit” is missing” and “Required tool “wimlib-imagex” is missing”
+-                   41.  install all the needed dependencies using the following command: sudo apt-get install -y --no-install-recommends genisoimage libwin-hivex-perl rsync wimtools
+-                   42. 
+
+-                      
 - 
 - **Outcome:** [Say whether the Windows VM installed and started; don’t guess]
 - **How I verified it:** [Describe how you confirmed Windows and Ubuntu both work]

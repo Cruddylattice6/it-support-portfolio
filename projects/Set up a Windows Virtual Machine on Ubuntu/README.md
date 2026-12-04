@@ -1,7 +1,7 @@
 # Practice Lab: Set Up a Windows Virtual Machine on Ubuntu
 
-**Status:** Planned  
-**Environment:** [Lenovo model, Intel Core i3 model, Ubuntu version, RAM]  
+**Status:** in- progress  
+**Environment:** Lenovo model, Intel Core i3 model, Ubuntu version, "puter 2"  
 **Purpose:** Check whether the computer can run a Windows virtual machine, then set one up without replacing Ubuntu.
 
 ## Scenario

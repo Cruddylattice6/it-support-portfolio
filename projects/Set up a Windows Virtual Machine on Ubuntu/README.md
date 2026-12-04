@@ -27,7 +27,14 @@ A Windows environment is needed for practice labs, but the home lab computer cur
 -                   4. Run grep -m1 -o vmx /proc/cpuinfo reply vmx vmx is the CPU flag for Intel VT-x—the processor feature that lets virtualization software run                              virtual machines more efficiently.
 -                   5. sudo apt update, sudo apt upgrade intall current updates
 -                   6. sudo apt install gnome boxes GNOME Boxes is a straightforward app for creating and opening virtual machines. In your setup, Ubuntu stays the                         host operating system, and Windows runs as a guest inside its own window. You provide a Windows installer ISO; Boxes uses it to set up the virtual                      computer
--                   7. 
+-                   7.Download the Windows 11 x64 ISO for the VM.
+-                   8. Open Boxes and select install from files
+-                   9. Select downloads and click windows11_client
+-                   10. No KVM
+-                   11. test -r /dev/kvm && test -w /dev/kvm && echo "kvm access works" || echo "KVM access denied"  Reply:kvm access works
+-                   12. command -v virsh || echo "virsh is not installed
+-                   13. virsh -c qemu:///session capabilities helps narrow down whether the “No KVM” message is coming from Boxes’ backend rather than from the CPU or                          KVM device itself.
+- 
 - **Outcome:** [Say whether the Windows VM installed and started; don’t guess]
 - **How I verified it:** [Describe how you confirmed Windows and Ubuntu both work]
 

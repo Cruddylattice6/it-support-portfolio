@@ -20,8 +20,14 @@ A Windows environment is needed for practice labs, but the home lab computer cur
 
 ## Results
 
-- **What I observed:** [Record the processor model, virtualization support, memory, and available storage]
-- **What I tried:** [List the setup steps you actually completed]
+- **What I observed:** 11th Gen Intel(R) Core (TM), virtualization support-confirmed, mem 7.1Gib , and 208 GiB available storage
+- **What I tried:** 1. Navigate to terminal
+-                   2. Run 'lscpu | grep -E 'Model name|Virtualization' model name shown
+-                   3. Run free -h and look to /dev/mapper/ubuntu--vg-ubuntu--lv under Avail column
+-                   4. Run grep -m1 -o vmx /proc/cpuinfo reply vmx vmx is the CPU flag for Intel VT-x—the processor feature that lets virtualization software run                              virtual machines more efficiently.
+-                   5. sudo apt update, sudo apt upgrade intall current updates
+-                   6. sudo apt install gnome boxes GNOME Boxes is a straightforward app for creating and opening virtual machines. In your setup, Ubuntu stays the                         host operating system, and Windows runs as a guest inside its own window. You provide a Windows installer ISO; Boxes uses it to set up the virtual                      computer
+-                   7. 
 - **Outcome:** [Say whether the Windows VM installed and started; don’t guess]
 - **How I verified it:** [Describe how you confirmed Windows and Ubuntu both work]
 

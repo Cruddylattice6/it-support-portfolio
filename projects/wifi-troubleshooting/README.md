@@ -1,7 +1,7 @@
 # Practice Lab: Wi-Fi Troubleshooting
 
-**Status:** Planned  
-**Environment:** [Computer and operating system]  
+**Status:** complete
+**Environment:** puter 2 ubuntu 26.04.1 LTS  
 **Purpose:** Practice a basic, safe troubleshooting process.
 
 ## Scenario
@@ -18,11 +18,16 @@ A test device cannot connect to a Wi-Fi network. This is a practice scenario, no
 
 ## Results
 
-- **What I observed:** [Fill this in after testing]
-- **What I tried:** [List the steps you actually took]
-- **Outcome:** [Say whether it connected; don’t guess]
-- **How I verified it:** [Describe the test you used]
+- **What I observed:** Wi-Fi mode is off, Other devices are connecting to network
+- **What I tried:** 1. open settings and navigate to wi-fi
+-                   2. switch wi-fi on
+- **Alternative Actions** 1. Navigate to Terminal
+-                         2. Run nmcli radio wifi
+-                         3. toggle wifi on, Run nmcli radio wifi on
+- **Outcome:** computer connected to wi-fi
+- **How I verified it:** open Firefox and successfully navigated to youtube.com
 
 ## What I learned
+I learned how to check Wi-Fi status and how to enable/disable the Wi-Fi using the Linux Terminal. HAd the issue continued I would have attempted to ping the default gateway. 1. Run ip route Command and look for the line starting with default via
+        2. ping the address shown
 
-[Add one or two things you learned, and what you would check next if the issue continued.]

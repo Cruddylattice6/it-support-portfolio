@@ -50,7 +50,15 @@ A Windows environment is needed for practice labs, but the home lab computer cur
 -                   27. repeat the proccess for BypassSecureBootCheck and set its value to 1
 -                   28. close Command Prompt and go back to windows setup screen, click back once and retry installation check
 -                   29. Installation check failed
--                 **30** Changing Directions. Gnome-Boxes may have an internal issue or a compatability issue with current system. Shifting to LXD  
+-                 **30** Changing Directions. Gnome-Boxes may have an internal issue or a compatability issue with current system. Shifting to LXD
+-                   31. new approach requires LXD snap, most ubuntu systems already have snap to check, Run snap version
+-                   32. install LXD, Run sudo snap install lxd
+-                   33. verify install, Run lxd --version
+-                   34. initialize lxd, Run lxd init (for beginner setup, accept defaults by pressing enter)
+-                   35. verify LXD is working, Run lxc info
+-                   36. To proceed with the installation, we need to prepare the downloaded image, by repackaging it with a tool called lxd-imagebuilder. lxd-imagebuilder is an image-building tool for LXC and LXD
+-                   37. install lxd-image builder, Run sudo snap install lxd-imagebuilder --classic --edge
+-                   38.    
 - 
 - **Outcome:** [Say whether the Windows VM installed and started; don’t guess]
 - **How I verified it:** [Describe how you confirmed Windows and Ubuntu both work]

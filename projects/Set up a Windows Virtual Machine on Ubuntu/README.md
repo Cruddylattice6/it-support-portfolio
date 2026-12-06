@@ -73,6 +73,11 @@ A Windows environment is needed for practice labs, but the home lab computer cur
 -                   50. verify the file download. Run, sudo file /tmp/lxd-imagebuilder/windows/virtio-win.iso is used to examine file, file type confirmed, ISO
 -                   51. Re-attempt re-imaging, Run, sudo lxd-imagebuilder repack-windows WindowsIsoImage.iso win11.lxd.iso
 -                   52. Successful Re-imaging, verified in download file gui
+-                 **53** Creating a VM
+-                   54. created a new, empty VM called win11. Run, lxc init win11 --vm --empty
+-                   55. the default storage size provided to new VM's is 10GB, which is not enough for windows 11. Increased the size to 50GB. Run, lxc config device override win11 root size=50GiB
+-                   56. Set CPU limits, lxc config set win11 limits.cpu=2 limits.memory=4GiB
+-                   57. 
 -                   
 -                   
 -                  

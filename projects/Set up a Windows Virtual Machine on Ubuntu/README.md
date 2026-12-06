@@ -62,9 +62,20 @@ A Windows environment is needed for practice labs, but the home lab computer cur
 -                   39. The file is now ready to repackage. during repackaging file name will change to, win11.lxd.iso, Run sudo lxd-imagebuilder repack-windows WindowsIsoImage.iso win11.lxd.iso
 -                   40. message “Required tool “hivexregedit” is missing” and “Required tool “wimlib-imagex” is missing”
 -                   41.  install all the needed dependencies using the following command: sudo apt-get install -y --no-install-recommends genisoimage libwin-hivex-perl rsync wimtools
--                   42. 
-
--                      
+-                   42. sudo lxd-imagebuilder repack-windows WindowsIsoImage.iso win11.lxd.iso to reimage and rename iso. Successfuly located driver, mount failed. 
+-                   43. Diagnosing Mounting Issue
+-                   44. ensure dependencies are installed, (sudo apt-get install -y --no-install-recommends genisoimage libwin-hivex-perl rsync wimtools)
+-                   45. Check whether the downloaded driver ISO exists and can be inspected,That /tmp file may be temporary and removed after the failed run. If it’s missing or file doesn’t identify it as an ISO, the bundled/downloaded driver image may be incomplete or invalid, ls -lh /tmp/lxd-imagebuilder/windows/virtio-win.iso, file /tmp/lxd-imagebuilder/windows/virtio-win.iso
+-                   46. Results, cruddylattice6@puter2:~/Downloads$ sudo file /tmp/lxd-imagebuilder/windows/virtio-win.iso /tmp/lxd-imagebuilder/windows/virtio-win.iso: empty
+-                   47. That confirms the cause: virtio-win.iso is empty (0 bytes), so there’s no filesystem for mount to read. The mount failure then makes lxd-imagebuilder stop.
+-                   48. The driver ISO can be downloaded from Fedora’s VirtIO downloads. Try replacing the empty file, sudo wget -O /tmp/lxd-imagebuilder/windows/virtio-win.iso \https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/latest-virtio/virtio-win.iso
+-                   49. verify file download. Run, sudo ls -lh /tmp/lxd-imagebuilder/windows/virtio-win.iso this shows the files size, as 837M
+-                   50. verify the file download. Run, sudo file /tmp/lxd-imagebuilder/windows/virtio-win.iso is used to examine file, file type confirmed, ISO
+-                   51. Re-attempt re-imaging, Run, sudo lxd-imagebuilder repack-windows WindowsIsoImage.iso win11.lxd.iso
+-                   52. Successful Re-imaging, verified in download file gui
+-                   
+-                   
+-                  
 - 
 - **Outcome:** [Say whether the Windows VM installed and started; don’t guess]
 - **How I verified it:** [Describe how you confirmed Windows and Ubuntu both work]

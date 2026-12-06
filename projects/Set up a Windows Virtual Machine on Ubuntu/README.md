@@ -77,8 +77,18 @@ A Windows environment is needed for practice labs, but the home lab computer cur
 -                   54. created a new, empty VM called win11. Run, lxc init win11 --vm --empty
 -                   55. the default storage size provided to new VM's is 10GB, which is not enough for windows 11. Increased the size to 50GB. Run, lxc config device override win11 root size=50GiB
 -                   56. Set CPU limits, lxc config set win11 limits.cpu=2 limits.memory=4GiB
--                   57. 
--                   
+-                   57. adding a TPM (trusted platform module), one of the things windows requires. called vtpm
+-                   58. Run, lxc config device add win11 vtpm tpm path=/dev/tpm0
+-                   59. add install media and make it a boot priority so that it boots automatically
+-                   60. Run, lxc config device add win11 install disk source=/home/cruddylattice6/Downloads/win11.lxd.iso boot.priority=10
+-                   61. Start installer. Run, lxc start win11 --console=vga
+-                   62. System message, LXD relies on remote-viewer or spicy to provide VGA console access
+-                   63. Run, sudo apt-get install -y --no-install-recommends virt-viewer
+-                   64. Run, sudo apt-get install -y --no-install-recommends spice-client-gtk
+-                   65. Software is used to display VM screen
+-                   66. Worked through windows installation screen, VM closed, reopened with, Run, lxc console win11 --type=vga
+-                   67. 
+
 -                   
 -                  
 - 

@@ -87,7 +87,7 @@ A Windows environment is needed for practice labs, but the home lab computer cur
 -                   64. Run, sudo apt-get install -y --no-install-recommends spice-client-gtk
 -                   65. Software is used to display VM screen
 -                   66. Worked through windows installation screen, VM closed, reopened with, Run, lxc console win11 --type=vga
--                   67. 
+-                   67. Network connection required to continue setup. BYpassed, Run, OOBE\BYPASSNRO. VM rebooted and new selection, "i dont have internet" available. 
 
 -                   
 -                  

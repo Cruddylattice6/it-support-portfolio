@@ -92,8 +92,8 @@ A Windows environment is needed for practice labs, but the home lab computer cur
 -                   
 -                  
 - 
-- **Outcome:** [Say whether the Windows VM installed and started; don’t guess]
-- **How I verified it:** [Describe how you confirmed Windows and Ubuntu both work]
+- **Outcome:** Windows VM successfully installed and Running
+- **How I verified it:** It's clearly running. Also, Run, sudo lxc list to list running VM's
 
 ## What I learned
 
